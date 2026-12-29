@@ -5,7 +5,8 @@ from smartcard.Exceptions import NoCardException, CardConnectionException
 from smartcard.util import toHexString
 
 # --- CONFIGURATION ---
-SPOOLMAN_URL = "http://192.168.0.3:7912"
+# Point to your local Spoolman IP address. If using Spoolman within Home Assistant, use the Home Assistant address.
+SPOOLMAN_URL = "http://192.168.XXX.XXX:7912"
 
 # Map Spoolman material names (uppercase) to Elegoo CANVAS (Base ID, Subtype ID)
 MATERIAL_MAP = {
